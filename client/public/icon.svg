@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Nutrify Icon">
+  <defs>
+    <linearGradient id="nutrifyRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff541e" />
+      <stop offset="52%" stop-color="#ff3e6b" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <linearGradient id="nutrifyLeaf" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6b35" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="nutrifyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1a18" />
+      <stop offset="100%" stop-color="#0d0c0b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="120" height="120" rx="30" fill="url(#nutrifyBg)" />
+  <circle cx="60" cy="60" r="42" fill="none" stroke="url(#nutrifyRing)" stroke-width="8.5" stroke-linecap="round" stroke-dasharray="232 32" />
+  <circle cx="91" cy="31" r="4.5" fill="#2dd4bf" />
+  <path d="M41 79 V43 L62 67 V41" fill="none" stroke="#f7f5f2" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M62 44 C73 36, 84 41, 82 54 C74 60, 65 56, 62 44 Z" fill="url(#nutrifyLeaf)" />
+  <path d="M62 79 V62" fill="none" stroke="#2dd4bf" stroke-width="6.5" stroke-linecap="round" />
+</svg>

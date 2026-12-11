@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: nutrify-super-app
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm --prefix client install && npm run client:build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URL
+        sync: false
+      - key: secret_Key
+        generateValue: true
+      - key: REFRESH_SECRET
+        generateValue: true

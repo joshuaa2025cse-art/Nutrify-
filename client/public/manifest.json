@@ -1,0 +1,17 @@
+{
+  "name": "Nutrify — Obsidian Nutrition Platform",
+  "short_name": "Nutrify",
+  "description": "Smart diet tracking, macro analytics, custom recipes, and daily nutrition scorecard.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0c0b",
+  "theme_color": "#ff541e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
